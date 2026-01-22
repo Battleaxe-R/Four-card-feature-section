@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Four card feature section</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    body {
+      text-align: center;
+      font-family: [Poppins](https: //fonts.google.com/specimen/Poppins);
+          color: hsl(212, 6%, 44%);
+      }
+
+      .main {
+        text-align: center;
+      }
+
+      span {
+        color: hsl(234, 12%, 34%);
+        font-weight: 600;
+        margin-bottom: 30px;
+      }
+
+      .all {
+        display: flex;
+        margin-top: 50px;
+        align-items: center;
+        margin-left: 170px;
+
+      }
+
+      .mid{
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .first {
+        border-top: hsl(180, 62%, 55%);
+        border-radius: 10px;
+        border-style: solid;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        height: 15rem;
+        text-align: left;
+        box-shadow:0 5px 10px rgba(173, 216, 230, 0.5);
+        margin-bottom: 40px;
+        justify-items: left;
+        width:20rem;
+        margin-right: 30px;
+
+      }
+
+      .second {
+        border-top: hsl(0, 78%, 62%);
+        border-radius: 10px;
+        border-style: solid;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        height: 15rem;
+        box-shadow:0 5px 10px rgba(173, 216, 230, 0.5);
+        text-align: left; margin-bottom: 40px;
+        width: 20rem;
+      }
+
+      .third {
+        border-top: hsl(34, 97%, 64%);
+        border-radius: 10px;
+        border-style: solid;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        height: 15rem;
+        box-shadow:0 5px 10px rgba(173, 216, 230, 0.5);
+        text-align: left; margin-bottom: 40px; width:20rem;
+      }
+
+      .fourth {
+        border-top: hsl(212, 86%, 64%);
+        border-radius: 10px;
+        border-style: solid;
+        border-left: none;
+        border-right: none;
+        border-bottom: none;
+        height: 15rem;
+        box-shadow:0 5px 10px rgba(173, 216, 230, 0.5);
+        text-align: left; margin-bottom: 40px; width:20rem;
+        margin-left: 50px;
+      }
+
+
+      .icon {
+        position: absolute;
+        bottom: 40px;
+        right: 40px;
+      }
+
+
+      .section {
+        position: relative;
+        margin-bottom: 10px;
+        padding-bottom: -5px;
+      }
+
+
+
+      /* Make a one column-layout instead of three column layout*/
+      @media (max-width: 375px) {
+        .all {
+          display: flex;
+          flex-direction: column !important;
+
+        }
+      }
+  </style>
+</head>
+
+<body>
+  <div class="main">
+
+
+    <h1 style="font-weight: 600; color: hsl(212, 6%, 44%);">
+      Reliable, efficient delivery <br>
+      <span>Powered by Technology</span>
+
+    </h1>
+
+
+    <p>
+      Our Artificial Intelligence powered tools use millions of project data <br> points
+      to ensure that your project is successful
+    </p>
+  </div>
+
+
+  <div class="all">
+
+    <div class="section">
+      <div class="first">
+        <span>Supervisor </span>
+        <p>Monitors activity to identify project roadblocks</p>
+      </div>
+      <div class="icon">
+        <img src="images/icon-supervisor.svg" alt="Supervisor">
+      </div>
+    </div>
+
+    <div class="mid">
+      <div class="section">
+        <div class="second">
+          <span>Team Builder</span>
+          <p>Scans our talent network to create the <br> optimal team for your project</p>
+          <div class="icon">
+            <img src="images/icon-team-builder.svg" alt="builder">
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="third">
+          <span>Karma</span>
+          <p>Regularly evaluates our talent to ensure quality</p>
+          <div class="icon">
+            <img src="images/icon-karma.svg" alt="karma">
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="section">
+      <div class="fourth">
+        <span> Calculator</span> <br>
+        <p>Uses data from past projects to provide better delivery estimates
+        </p>
+        <div class="icon">
+          <img src="images/icon-calculator.svg" alt="Calculator">
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+
+
+  <footer>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">Raphael Israel</a>.
+    </p>
+  </footer>
+</body>
+
+</html>
